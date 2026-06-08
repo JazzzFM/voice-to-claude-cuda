@@ -1,0 +1,35 @@
+{
+  "name": "voice-to-claude-cuda-marketplace",
+  "description": "CUDA-enabled voice dictation plugin for Claude Code.",
+  "owner": {
+    "name": "JazzzFM",
+    "url": "https://github.com/JazzzFM"
+  },
+  "plugins": [
+    {
+      "name": "voice-to-claude-cuda",
+      "source": "./",
+      "description": "High-quality voice dictation using whisper.cpp with CUDA acceleration on Linux/NVIDIA. Hold Ctrl+Alt, speak, release to transcribe.",
+      "version": "0.1.0",
+      "author": {
+        "name": "JazzzFM",
+        "url": "https://github.com/JazzzFM"
+      },
+      "homepage": "https://github.com/JazzzFM/voice-to-claude-cuda",
+      "repository": "https://github.com/JazzzFM/voice-to-claude-cuda",
+      "license": "MIT",
+      "keywords": [
+        "speech-to-text",
+        "stt",
+        "voice",
+        "dictation",
+        "whisper",
+        "audio",
+        "accessibility",
+        "cuda",
+        "nvidia",
+        "gpu"
+      ]
+    }
+  ]
+}

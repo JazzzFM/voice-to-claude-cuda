@@ -1,0 +1,13 @@
+{
+  "name": "voice-to-claude-cuda",
+  "description": "High-quality voice dictation for Claude Code using whisper.cpp with CUDA acceleration on Linux/NVIDIA",
+  "version": "0.1.0",
+  "author": {
+    "name": "JazzzFM",
+    "url": "https://github.com/JazzzFM"
+  },
+  "homepage": "https://github.com/JazzzFM/voice-to-claude-cuda",
+  "repository": "https://github.com/JazzzFM/voice-to-claude-cuda",
+  "license": "MIT",
+  "keywords": ["speech-to-text", "stt", "voice", "dictation", "whisper", "audio", "accessibility", "cuda", "nvidia", "gpu"]
+}

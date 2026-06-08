@@ -1,0 +1,13 @@
+voice-to-claude-cuda
+
+This project is derived from:
+
+- voice-to-claude by Enes Basbug
+  https://github.com/enesbasbug/voice-to-claude
+- VoiceToClipboard
+
+It builds and runs whisper.cpp by ggml-org as an external dependency:
+
+  https://github.com/ggml-org/whisper.cpp
+
+See each upstream project for its license and copyright notices.
